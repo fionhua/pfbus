@@ -16,6 +16,9 @@ The PFBus protocol is independent of any single model provider, framework, or pr
 
 > **"PFBus is the protocol. My AI Buddies is the product built on it."**
 
+> ⚠️ Scope note:
+> PFBus does not include built-in sender authentication, automatic memory synchronization, or guaranteed compatibility with all AI providers.
+
 ---
 
 ## 🚀 Quick Syntax (15 Seconds)
