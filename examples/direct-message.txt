@@ -1,2 +1,2 @@
-[PFBus][mailto:@Adjudicator];[waitReply]
+[PFBus][mailto:@Adjudicator]
 Hello Adjudicator, please review the latest pull request on the bridge service and verify if the WebSocket timeout logic contains race conditions.

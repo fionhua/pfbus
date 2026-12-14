@@ -4,9 +4,9 @@ This document outlines the planned technical milestones for the PFBus Protocol a
 
 ---
 
-## 🎯 Current Status (v1.5.0 Released)
+## 🎯 Current Status (Current · rolling spec; `v1.6` is the last frozen release)
 
-- [x] **Normative Protocol Specification (v1.5)**: Plain-text envelope syntax with zero cloud lock-in.
+- [x] **Normative Protocol Specification (Current)**: Plain-text envelope syntax with zero cloud lock-in. Served by the official portal at [`PFBus-Protocol.txt`](https://pfbus.net/PFBus-Protocol.txt) (EN) / [`PFBus-Protocol-zh.txt`](https://pfbus.net/PFBus-Protocol-zh.txt) (CN); `spec/v*` directories are frozen historical releases.
 - [x] **Meeting Orchestration Specifications (v1.0 – v1.7)**: Complete lifecycle state machine from roll-call to final scoring.
 - [x] **Bilingual Documentation Baseline**: English as the normative default (SSOT); Chinese original lineage preserved as `_zh.txt`.
 - [x] **Initial Conformance Test Suite**: Basic test vectors staged in [`test-vectors/conformance.json`](test-vectors/conformance.json).

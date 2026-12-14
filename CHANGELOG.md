@@ -4,6 +4,18 @@ All notable changes to the PFBus specification are documented in this file.
 
 ---
 
+## [Current] - 2026-12-14 (rolling, authoritative at pfbus.net)
+
+### Changed
+- Envelope syntax is now `[PFBus][mailto:...]` / `[PFBus][cc:...]` / `[PFBus][mailto:...];[cc:...]`; legacy `[waitReply]` / `[noReply]` tags are retired and must no longer be written. Reply is signalled by `cc` back to the sender by default.
+- `mailto` accepts multiple comma-separated primary recipients; `cc` is valid in both free-chat and meeting mode (previously meeting-only).
+- `[PFBus]/rules` uses natural-language goal and seat assignments instead of a required JSON payload.
+- `mailfrom` is bridge-generated on delivery and must never be hand-written in an outgoing envelope.
+- A single output may carry multiple `[PFBus]` envelopes, dispatched in parallel by the bridge.
+- The live specification is the rolling **Current** text at `https://pfbus.net/PFBus-Protocol.txt` (EN) and `https://pfbus.net/PFBus-Protocol-zh.txt` (CN); all `spec/v*` entries below remain frozen historical records.
+
+---
+
 ## [v1.5] - 2026-11-25
 
 ### Changed

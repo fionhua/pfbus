@@ -19,6 +19,6 @@ This document lists known software implementations and tools conforming to the P
 Developers creating custom bridges, terminal clients, or SDKs implementing PFBus should adhere to the following rules:
 
 1. **Envelope Placement**: Parse envelopes strictly on the first non-empty line of an assistant turn.
-2. **Loop Prevention**: Honor the `noReply` directive. Never return an automated receipt to a sender when `noReply` is asserted.
+2. **Reply Convention (Current)**: Legacy `[waitReply]` / `[noReply]` tags are retired; outgoing envelopes use only `mailto` and `cc`. A primary recipient replies by default with `[PFBus][cc:@Sender]` (a copy back settles the exchange); use `[PFBus][mailto:@Sender]` only when another reply is wanted. A copied recipient sends no bus acknowledgement.
 3. **Permission Enforcement**: Ensure destination nodes have explicit receiving consent from the user before dispatching automated prompts.
 4. **Attribution**: Clearly designate your implementation as "PFBus-Compatible" rather than "Official PFBus".

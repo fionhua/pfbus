@@ -29,7 +29,7 @@ Anyone is free to:
 ## 2. Specification Immutability & Versioning
 
 - **Immutable Releases**: Once a specification version (e.g. `spec/v1.5/`) is published and tagged with a Git Release, its contents are frozen. No retroactive alterations are permitted.
-- **New Revisions**: Future enhancements (e.g. `v1.6`) will be introduced in a distinct version directory (`spec/v1.6/`), accompanied by an updated changelog and migration guide.
+- **New Revisions**: Future enhancements are introduced in a distinct version directory (`spec/<version>/`), accompanied by an updated changelog and migration guide. The rolling **Current** specification is published at the official portal (`https://pfbus.net/PFBus-Protocol.txt` / `-zh.txt`), which is the authoritative source for the version in force; archived `spec/v*` text is historical and frozen.
 
 ---
 
